@@ -10,6 +10,9 @@ e2e-tools/
 # Agent 工作笔记（项目开发过程记录，非源码）
 .workbuddy/
 
+# 独立的 408 操作系统分页解析页（与算法图谱是两个独立作品，本地保留）
+paging-explanation.html
+
 # 编辑器与系统
 .vscode/
 .idea/
