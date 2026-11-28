@@ -1,0 +1,25 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+.cache/
+
+# 浏览器端校验用的临时安装目录（见 tools/browser-check.mjs）
+e2e-tools/
+
+# Agent 工作笔记（项目开发过程记录，非源码）
+.workbuddy/
+
+# 编辑器与系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志与临时文件
+*.log
+npm-debug.log*
+*.tmp
+*.bak

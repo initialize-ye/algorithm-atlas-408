@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f4f6f9" />
+  <meta name="description" content="面向计算机考研 408 的数据结构与算法交互可视化图谱。" />
+  <title>408 算法图谱 · Algorithm Atlas</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="masthead">
+      <div class="masthead-left">
+        <button class="menu-toggle" id="menu-toggle" aria-label="打开算法目录" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+        <a class="brand" href="#/" aria-label="408 算法图谱首页">
+          <span class="brand-seal">408</span>
+          <span class="brand-text">
+            <strong>算法图谱</strong>
+            <small>ALGORITHM ATLAS</small>
+          </span>
+        </a>
+        <button class="rail-expand" id="rail-expand" type="button" aria-label="展开算法目录" aria-expanded="false" title="展开目录">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+          <span>目录</span>
+        </button>
+        <span class="masthead-rule" aria-hidden="true"></span>
+        <span class="masthead-note">数据结构 · 计算机考研</span>
+      </div>
+      <div class="masthead-right">
+        <span class="key-hint"><kbd>Space</kbd> 播放</span>
+        <span class="key-hint"><kbd>←</kbd><kbd>→</kbd> 单步</span>
+        <span class="key-hint"><kbd>R</kbd> 重置</span>
+        <a class="about-link" href="#/about">使用说明</a>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="index-rail" id="index-rail">
+        <div class="index-head">
+          <span class="eyebrow">INDEX / 目录</span>
+          <span class="index-count" id="index-count">--</span>
+          <button class="rail-toggle" id="rail-toggle" type="button" aria-label="收起算法目录" title="收起目录" aria-expanded="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"></path></svg>
+            <span>收起</span>
+          </button>
+        </div>
+        <label class="search-box" for="algo-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+          <input id="algo-search" type="search" placeholder="搜索算法 / 知识点" autocomplete="off" aria-label="搜索算法或知识点" />
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+        <div class="rail-about">
+          <a class="rail-about-link" href="#/about">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 11v5"></path><path d="M12 7.6v.6"></path></svg>
+            使用说明 · 视觉约定 · 快捷键
+          </a>
+        </div>
+        <nav class="index-nav" id="index-nav" aria-label="算法目录"></nav>
+        <div class="rail-foot">
+          <span>DS · 408</span>
+          <span class="rail-foot-line"></span>
+          <span id="rail-version">version</span>
+        </div>
+      </aside>
+      <div class="rail-scrim" id="rail-scrim" hidden></div>
+
+      <main class="main-canvas" id="main-canvas" tabindex="-1">
+        <div id="view-root">
+          <div class="boot-hint" id="boot-hint">
+            <div class="boot-hint-mark">408</div>
+            <h2>正在载入算法图谱…</h2>
+            <p>若页面一直停留在这里，请确认已启用 JavaScript，并通过 HTTP 服务打开（例如 <code>http://127.0.0.1:4180/</code>），不要直接双击以 <code>file://</code> 方式打开。</p>
+          </div>
+          <noscript>
+            <div class="boot-hint">
+              <div class="boot-hint-mark">408</div>
+              <h2>需要启用 JavaScript</h2>
+              <p>本页面的交互可视化依赖 JavaScript。请启用 JavaScript，并通过 HTTP 服务打开（例如 <code>http://127.0.0.1:4180/</code>），不要直接双击以 <code>file://</code> 方式打开。</p>
+            </div>
+          </noscript>
+        </div>
+        <footer class="site-foot">
+          <span>408 算法图谱 · 为理解而可视化</span>
+          <span class="foot-mono">MADE FOR DEEP UNDERSTANDING</span>
+        </footer>
+      </main>
+    </div>
+  </div>
+  <div class="toast-stack" id="toast-stack" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

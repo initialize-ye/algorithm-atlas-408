@@ -1,0 +1,12 @@
+{
+  "name": "algorithm-atlas-408",
+  "version": "1.9.0",
+  "private": true,
+  "type": "module",
+  "description": "面向计算机考研 408 的数据结构与算法交互可视化站点",
+  "scripts": {
+    "verify": "node tools/verify.mjs",
+    "verify:browser": "node tools/browser-check.mjs",
+    "serve": "python -m http.server 4180"
+  }
+}
